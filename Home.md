@@ -1,1 +1,1 @@
-Welcome to the sharpkeys wiki!
+Welcome to the SharpKeys wiki!
