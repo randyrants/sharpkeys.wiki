@@ -36,4 +36,4 @@ The [menu key](https://user-images.githubusercontent.com/607888/34588637-54b4a9d
 
 ---
 
-Based on [#64](../../issues/64)
+Based on [#64](../issues/64)
