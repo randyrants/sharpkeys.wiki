@@ -1,0 +1,39 @@
+You can try these mappings when using an [Apple Magic Keyboard (with numpad)](https://www.apple.com/shop/product/MQ052LL/A/magic-keyboard-with-numeric-keypad-us-english?fnode=56):
+
+![Screenshot](https://user-images.githubusercontent.com/607888/34587789-156f0370-f1aa-11e7-82db-7dd3ed239cc4.png)
+
+This is the registry data:
+
+    Windows Registry Editor Version 5.00
+
+    [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Keyboard Layout]
+    "Scancode Map"=hex:00,00,00,00,00,00,00,00,0c,00,00,00,37,e0,64,00,46,00,65,00,\
+      20,e0,67,00,6a,e0,68,00,2e,e0,69,00,30,e0,6a,00,45,00,45,e0,5b,e0,38,00,38,\
+      00,5b,e0,5c,e0,38,e0,38,e0,5c,e0,00,00,00,00
+
+Save the above in a `.reg` file (e.g. "apple_keyboard.reg" for example), double-click the file, allow it to be imported. Log off and back on (you _may_ need to reboot) and you're set!
+
+This maps:
+
+* <kbd>F13</kbd> -> <kbd>PrtScr</kbd>
+* <kbd>F14</kbd> -> <kbd>Scroll Lock</kbd>
+* <kbd>F15</kbd> -> [Sorry, can't map to <kbd>break</kbd>](https://stackoverflow.com/a/38850436/215042)
+* <kbd>F16</kbd> -> <kbd>(Un)Mute</kbd>
+* <kbd>F17</kbd> -> <kbd>Web: Back</kbd>
+* <kbd>F18</kbd> -> <kbd>Volume Down</kbd>
+* <kbd>F19</kbd> -> <kbd>Volume Up</kbd>
+* <kbd>Clear</kbd> -> <kbd>NumLock</kbd>
+* <kbd>Left Option</kbd> -> <kbd>Left Windows</kbd>
+* <kbd>Left Command</kbd> -> <kbd>Left Alt</kbd>
+* <kbd>Right Option</kbd> -> <kbd>Right Windows</kbd>
+* <kbd>Right Command</kbd> -> <kbd>Right Alt</kbd>
+
+Unfortunately the <kbd>⏏</kbd> key (between <kbd>F12</kbd> and <kbd>F13</kbd>) and the <kbd>fn</kbd> button cannot be mapped (the latter would be mapped to <kbd>insert</kbd>).
+
+Tip: combine the above settings with [Tray Status Pro](https://www.traystatus.com/) to show the numlock and caps-lock states (can also do scroll-lock). 
+
+The [menu key](https://user-images.githubusercontent.com/607888/34588637-54b4a9dc-f1ae-11e7-9726-48812fcfbe70.png) is missing on the Apple Magic Keyboard so it's not mapped in the above (maybe possible to use <kbd>F17</kbd> for; but haven't figured out the codes (yet)). The rest works as expected.
+
+---
+
+Based on [#64](../../issues/64)
