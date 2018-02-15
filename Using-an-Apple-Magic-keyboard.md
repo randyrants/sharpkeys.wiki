@@ -28,12 +28,13 @@ This maps:
 * <kbd>Right Option</kbd> -> <kbd>Right Windows</kbd>
 * <kbd>Right Command</kbd> -> <kbd>Right Alt</kbd>
 
-Unfortunately the <kbd>⏏</kbd> key (between <kbd>F12</kbd> and <kbd>F13</kbd>) and the <kbd>fn</kbd> button cannot be mapped (the latter would be mapped to <kbd>insert</kbd>).
+Unfortunately the <kbd>⏏</kbd> key (between <kbd>F12</kbd> and <kbd>F13</kbd>) and the <kbd>fn</kbd> button cannot be mapped† (the latter would be mapped to <kbd>insert</kbd>).
 
 Tip: combine the above settings with [Tray Status Pro](https://www.traystatus.com/) to show the numlock and caps-lock states (can also do scroll-lock). 
 
 The [menu key](https://user-images.githubusercontent.com/607888/34588637-54b4a9dc-f1ae-11e7-9726-48812fcfbe70.png) is missing on the Apple Magic Keyboard so it's not mapped in the above (maybe possible to use <kbd>F17</kbd> for; but haven't figured out the codes (yet)). The rest works as expected.
 
 ---
+†I have found some useful / hopeful information [here](http://1428systems.com/uncategorized/making-apple-aluminum-keyboard-work-under-windows/) but haven't got it working yet; the process will need to be 'customized' or 'updated' to the latest standings. For example: the registry key mentioned is no longer in `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\KeyMagic\` but in `Computer\HKEY_CURRENT_USER\Software\Apple Inc.\Apple Keyboard Support\`. The latest (as far as I'm aware) BootCamp software can be found [here](http://support.apple.com/downloads/DL1837/en_US/bootcamp5.1.5769.zip) and it's easy to extract only `BootCamp.msi` and `AppleKeyboardInstaller64.exe`. You can then run `Bootcamp.msi` (from an elevated prompt or by "Run as Administrator") and if you only extracted the Keyboard Installer it won't install anything else. The registry key will be there but changing the value mentioned (`OSXFnBehavior`) to `0` doesn't make the <kbd>fn</kbd> work (yet). I will try to find a solution from time-to-time when I have some spare time to tinker with this. But don't ask me for any progress. If it's not mentioned here it there won't be any.
 
 Based on [#64](../issues/64)
